@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,50:1e40af,100:0891b2&height=160&section=header&text=Muhamad%20Raihan&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Information%20Systems%20%7C%20Full-Stack%20Web%20Development&descSize=13&descAlignY=65" width="100%"/>
+
 ### Information Systems Student · Junior Full-Stack Web Developer
 
 Building practical web applications and digital solutions.
@@ -10,8 +12,6 @@ Building practical web applications and digital solutions.
 ![Followers](https://img.shields.io/github/followers/muhamad-raihan77?style=flat-square&label=Followers&color=blue)
 ![Profile Views](https://komarev.com/ghpvc/?username=muhamad-raihan77&style=flat-square&color=0891b2&label=Profile%20Views)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,50:1e40af,100:0891b2&height=140&section=header&text=Muhamad%20Raihan&fontSize=35&fontColor=ffffff&fontAlignY=50&desc=Information%20Systems%20%7C%20Full-Stack%20Web%20Development&descSize=12&descAlignY=75" width="100%"/>
-
 </div>
 
 ---
@@ -20,9 +20,9 @@ Building practical web applications and digital solutions.
 
 Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in web development and technology.
 
-I enjoy learning how websites and applications are built, from designing user interfaces to developing backend systems and managing databases. I believe that technology is not just about writing code, but also about creating useful solutions that can solve real-world problems.
+I enjoy learning how websites and applications are designed and developed, from creating user interfaces to building backend systems and managing databases. I believe technology is not just about developing applications, but also about creating useful solutions that can solve real-world problems.
 
-Currently, I am focusing on improving my skills in full-stack web development, exploring modern technologies, and building projects that help me gain practical experience.
+Currently, I am focusing on improving my skills in full-stack web development through academic assignments, personal projects, and hands-on experience. I enjoy exploring new technologies, experimenting with different ideas, and continuously improving my development skills.
 
 I am always open to learning new things, exploring opportunities, and collaborating with others to grow as a developer.
 
@@ -43,21 +43,22 @@ I am always open to learning new things, exploring opportunities, and collaborat
 
 | Project | Tech Stack | Description |
 |:---|:---|:---|
-| 🌐 [ERP Web Application](https://github.com/muhamad-raihan77/erp-management-system) | Laravel, PHP, MySQL | A web-based ERP application designed to support and integrate business processes in one centralized system |
-| 🏢 [Organization Management System](https://github.com/muhamad-raihan77/projek12-ci3-web-organisasi-prfict-hima) | CodeIgniter 3, PHP, MySQL | A digital management system for organizational administration, member information, programs, and documentation |
-| 📷 Gesture Camera | Python, OpenCV, MediaPipe | A computer vision application for real-time hand gesture detection using a webcam |
-| 💻 [Personal Portfolio](https://github.com/muhamad-raihan77/web-portofolio-raihan) | HTML, CSS, JavaScript | A responsive personal portfolio website to showcase projects, technical skills, and development progress |
+| ☕ [Coffee Shop Management System](https://github.com/muhamad-raihan77/coffee-shop-management-system) | Laravel, PHP, MySQL | An integrated coffee shop management system designed to manage products, inventory, sales transactions, and business operations |
+| 🧠 MinddCare App | Mobile Application | A digital application project focused on developing user-oriented solutions |
+| 🎓 CI3 Web Akademik | CodeIgniter 3, PHP, MySQL | An academic information system designed to support educational administration and academic data management |
+| 🌱 Nurtiva | Web Application | A digital project focused on developing practical solutions through technology |
+| 🏢 [Organization Management System](https://github.com/muhamad-raihan77/projek12-ci3-web-organisasi-prfict-hima) | CodeIgniter 3, PHP, MySQL | A web-based application for managing organizational administration, programs, member information, and documentation |
 
 ---
 
 ## 🎯 Development Focus
 
 - Full-Stack Web Application Development
-- Backend Development
-- Frontend Development
+- Backend Development with PHP and Laravel
+- Frontend Development with JavaScript and Vue.js
 - RESTful API Development
 - Database Design and Management
-- Responsive Web Design
+- Responsive Web Interface Development
 - Software Architecture
 - Clean and Maintainable Code
 - Version Control with Git and GitHub
@@ -71,7 +72,7 @@ I am always open to learning new things, exploring opportunities, and collaborat
 - Node.js and Backend Development
 - Python and Django
 - RESTful API Development
-- Database Management
+- Database Design and Management
 - Web Application Architecture
 - Software Development Practices
 
