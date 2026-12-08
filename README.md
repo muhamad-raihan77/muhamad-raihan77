@@ -1,8 +1,6 @@
 
 <div align="center">
 
-# MUHAMAD RAIHAN
-
 ### Information Systems Student · Junior Full-Stack Web Developer
 
 Building practical web applications and digital solutions.
