@@ -1,184 +1,68 @@
- <div align="center">
-
-# MUHAMAD RAIHAN
-
-### Information Systems Student · Junior Full-Stack Web Developer
-
-Building Web Applications · Exploring Software Engineering · Creating Digital Solutions
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-reyhanrf.my.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reyhanrf.my.id)
-[![GitHub](https://img.shields.io/badge/GITHUB-muhamad--raihan77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhamad-raihan77)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:172554,100:075985&height=160&section=header&text=MUHAMAD%20RAIHAN&fontSize=38&fontColor=ffffff&fontAlignY=45&desc=INFORMATION%20SYSTEMS%20%7C%20FULL-STACK%20WEB%20DEVELOPMENT&descSize=12&descAlignY=70" />
-
-</div>
-
----
-
-## About Me
-
-I am an **Information Systems student** with a strong interest in web application development and software solutions.
-
-My current focus is developing web applications across the **frontend, backend, database, and API layers**, while continuously improving my understanding of software development through academic and personal projects.
-
-I enjoy building practical information systems that help solve real-world problems, particularly in business operations, organizational management, and digital services.
-
-I believe in continuous learning, writing maintainable code, and developing software solutions that are functional, structured, and user-friendly.
-
----
-
-## Technical Skills & Technology Stack
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,vue" height="42" />
-
-**Backend Development**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,django" height="42" />
-
-**Database Management**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql" height="42" />
-
-**Development Tools & Environment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,bash,postman" height="42" />
-
-Additional Tools: Laragon · Antigravity
-
----
-
-## Featured Projects
-
-### 01. NURTIVA — Maternal & Child Health Platform
-
-An educational platform focused on maternal and child health, supporting the First 1,000 Days of Life (HPK) and stunting prevention.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[Repository](https://github.com/muhamad-raihan77/nurtiva)
-
----
-
-### 02. Barbados35 — Coffee Shop Management System
-
-A coffee shop management application designed to support business operations, including administration, customer services, kitchen operations, barista operations, and supply chain management.
-
-**Technologies:** Laravel · PHP · MySQL · JavaScript
-
-[Repository](https://github.com/muhamad-raihan77/coffee-shop-management-system)
-
----
-
-### 03. Hanshopp — Fashion E-Commerce Website
-
-A responsive fashion e-commerce website for men's and women's fashion products, focusing on product presentation and user-friendly navigation.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[Repository](https://github.com/muhamad-raihan77/hanshopp)
-
----
-
-### 04. Personal Portfolio Website
-
-A personal developer portfolio showcasing projects, technical skills, certifications, and development experience.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[Live Website](https://reyhanrf.my.id) · [Repository](https://github.com/muhamad-raihan77/web-portofolio-raihan)
-
----
-
-### 05. Smart IT Helpdesk Dashboard
-
-A web-based IT helpdesk dashboard designed to present IT support-related information through a structured interface.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[Repository](https://github.com/muhamad-raihan77/Smart-IT-Helpdesk-Dashboard)
-
----
-
-## Development Focus
-
-- Full-stack web application development
-- Backend development using PHP and Laravel
-- Frontend development using JavaScript and Vue.js
-- RESTful API development and integration
-- Relational database design and management
-- Responsive web interface development
-- Software architecture fundamentals
-- Git-based version control and collaboration
-- Writing structured and maintainable code
-- Understanding business processes through Information Systems
-
----
-
-## Currently Learning
-
-- Laravel and modern PHP development
-- Node.js and backend development
-- JavaScript and Vue.js
-- Python and Django
-- RESTful API development
-- Database optimization and management
-- Web application architecture
-- Software engineering practices
-- Application security fundamentals
-
----
-
-## Development Environment
-
-| Category | Tools |
-|---|---|
-| Code Editor | Visual Studio Code |
-| Version Control | Git & GitHub |
-| Terminal | Git Bash |
-| Local Development | Laragon |
-| API Testing | Postman |
-| Development Assistant | Antigravity |
-
----
-
-## GitHub Statistics
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhamad-raihan77&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" />
+<!-- Header Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=170&section=header&text=Muhamad%20Raihan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20%E2%80%A2%20Junior%20Full-Stack%20Web%20Developer&descSize=13&descAlignY=58" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamad-raihan77&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+<!-- Typing Animation -->
+<a href="https://github.com/muhamad-raihan77">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Building+Web+Applications;Exploring+Software+Engineering;Creating+Digital+Solutions" alt="Typing SVG" />
+</a>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=muhamad-raihan77&theme=github-dark-blue&hide_border=true" />
+<br/>
+
+<!-- GitHub Followers & Profile Views -->
+<p>
+  <img src="https://img.shields.io/github/followers/muhamad-raihan77?label=FOLLOWERS&style=for-the-badge&logo=github&color=1e293b&labelColor=2563eb" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=muhamad-raihan77&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<br/>
+
+<!-- Portfolio & GitHub Links -->
+<p>
+  <a href="https://reyhanrf.my.id" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-REYHANRF.MY.ID-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <br/>
+  <a href="https://github.com/muhamad-raihan77" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-MUHAMAD--RAIHAN77-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://github.com/muhamad-raihan77?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/REPOSITORIES-19%20PUBLIC-ea4335?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## GitHub Activity
+### 🧑‍💻 About Me
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhamad-raihan77&theme=github-compact&hide_border=true&area=true" />
-
-</div>
-
----
-
-## Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Muhamad%20Raihan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhamad-raihan77)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reyhanrf.my.id)
-
-### Keep Learning. Keep Building.
-
-*Learning through projects and building practical software solutions.*
-
-<sub>© 2026 Muhamad Raihan</sub>
-
-</div>
+```javascript
+const developer = {
+  name: "Muhamad Raihan",
+  university: "Horizon University Indonesia",
+  major: "Information Systems",
+  role: "Junior Full-Stack Web Developer",
+  portfolio: "[https://reyhanrf.my.id](https://reyhanrf.my.id)",
+  github: "[https://github.com/muhamad-raihan77](https://github.com/muhamad-raihan77)",
+  about: [
+    "Information Systems student with a strong interest in web application development and software solutions.",
+    "Developing web applications across frontend, backend, database, and API layers through academic and personal projects.",
+    "Building practical information systems for business operations, organizational management, and digital services."
+  ],
+  developmentFocus: [
+    "Full-stack web application development (PHP, Laravel, JavaScript, Vue.js)",
+    "RESTful API development, integration & relational database management",
+    "Responsive web interface development & software architecture fundamentals",
+    "Git-based version control, structured maintainable code & business process analysis"
+  ],
+  currentlyLearning: [
+    "Laravel and modern PHP development",
+    "Node.js, Python, and Django backend development",
+    "JavaScript and Vue.js frontend architecture",
+    "Database optimization, web application architecture & security fundamentals"
+  ],
+  motto: "Keep Learning. Keep Building. Learning through projects and building practical software solutions.",
+  status: "🚀 Open to internship opportunities & software development collaboration"
+};
