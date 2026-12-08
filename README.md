@@ -1,68 +1,135 @@
+
 <div align="center">
 
-<!-- Header Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=170&section=header&text=Muhamad%20Raihan&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20%E2%80%A2%20Junior%20Full-Stack%20Web%20Developer&descSize=13&descAlignY=58" />
+# MUHAMAD RAIHAN
 
-<!-- Typing Animation -->
-<a href="https://github.com/muhamad-raihan77">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Building+Web+Applications;Exploring+Software+Engineering;Creating+Digital+Solutions" alt="Typing SVG" />
-</a>
+### Information Systems Student · Junior Full-Stack Web Developer
 
-<br/>
+Building practical web applications and digital solutions.
 
-<!-- GitHub Followers & Profile Views -->
-<p>
-  <img src="https://img.shields.io/github/followers/muhamad-raihan77?label=FOLLOWERS&style=for-the-badge&logo=github&color=1e293b&labelColor=2563eb" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=muhamad-raihan77&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0891b2?style=flat-square&logo=googlechrome&logoColor=white)](https://reyhanrf.my.id)
+[![GitHub](https://img.shields.io/badge/GITHUB-muhamad--raihan77-181717?style=flat-square&logo=github)](https://github.com/muhamad-raihan77)
+![Followers](https://img.shields.io/github/followers/muhamad-raihan77?style=flat-square&label=Followers&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=muhamad-raihan77&style=flat-square&color=0891b2&label=Profile%20Views)
 
-<br/>
-
-<!-- Portfolio & GitHub Links -->
-<p>
-  <a href="https://reyhanrf.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-REYHANRF.MY.ID-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <br/>
-  <a href="https://github.com/muhamad-raihan77" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-MUHAMAD--RAIHAN77-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/muhamad-raihan77?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/REPOSITORIES-19%20PUBLIC-ea4335?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,50:1e40af,100:0891b2&height=140&section=header&text=Muhamad%20Raihan&fontSize=35&fontColor=ffffff&fontAlignY=50&desc=Information%20Systems%20%7C%20Full-Stack%20Web%20Development&descSize=12&descAlignY=75" width="100%"/>
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-```javascript
-const developer = {
-  name: "Muhamad Raihan",
-  university: "Horizon University Indonesia",
-  major: "Information Systems",
-  role: "Junior Full-Stack Web Developer",
-  portfolio: "[https://reyhanrf.my.id](https://reyhanrf.my.id)",
-  github: "[https://github.com/muhamad-raihan77](https://github.com/muhamad-raihan77)",
-  about: [
-    "Information Systems student with a strong interest in web application development and software solutions.",
-    "Developing web applications across frontend, backend, database, and API layers through academic and personal projects.",
-    "Building practical information systems for business operations, organizational management, and digital services."
-  ],
-  developmentFocus: [
-    "Full-stack web application development (PHP, Laravel, JavaScript, Vue.js)",
-    "RESTful API development, integration & relational database management",
-    "Responsive web interface development & software architecture fundamentals",
-    "Git-based version control, structured maintainable code & business process analysis"
-  ],
-  currentlyLearning: [
-    "Laravel and modern PHP development",
-    "Node.js, Python, and Django backend development",
-    "JavaScript and Vue.js frontend architecture",
-    "Database optimization, web application architecture & security fundamentals"
-  ],
-  motto: "Keep Learning. Keep Building. Learning through projects and building practical software solutions.",
-  status: "🚀 Open to internship opportunities & software development collaboration"
-};
+Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in web development and technology.
+
+I enjoy learning how websites and applications are built, from designing user interfaces to developing backend systems and managing databases. I believe that technology is not just about writing code, but also about creating useful solutions that can solve real-world problems.
+
+Currently, I am focusing on improving my skills in full-stack web development, exploring modern technologies, and building projects that help me gain practical experience.
+
+I am always open to learning new things, exploring opportunities, and collaborating with others to grow as a developer.
+
+---
+
+## 🛠️ Tech Stack & Tooling
+
+| Category | Technologies |
+|:---|:---|
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) |
+| **Backend & API** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) |
+| **Development Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Tech Stack | Description |
+|:---|:---|:---|
+| 🌐 [ERP Web Application](https://github.com/muhamad-raihan77/erp-management-system) | Laravel, PHP, MySQL | A web-based ERP application designed to support and integrate business processes in one centralized system |
+| 🏢 [Organization Management System](https://github.com/muhamad-raihan77/projek12-ci3-web-organisasi-prfict-hima) | CodeIgniter 3, PHP, MySQL | A digital management system for organizational administration, member information, programs, and documentation |
+| 📷 Gesture Camera | Python, OpenCV, MediaPipe | A computer vision application for real-time hand gesture detection using a webcam |
+| 💻 [Personal Portfolio](https://github.com/muhamad-raihan77/web-portofolio-raihan) | HTML, CSS, JavaScript | A responsive personal portfolio website to showcase projects, technical skills, and development progress |
+
+---
+
+## 🎯 Development Focus
+
+- Full-Stack Web Application Development
+- Backend Development
+- Frontend Development
+- RESTful API Development
+- Database Design and Management
+- Responsive Web Design
+- Software Architecture
+- Clean and Maintainable Code
+- Version Control with Git and GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Laravel and Modern PHP Development
+- JavaScript and Vue.js
+- Node.js and Backend Development
+- Python and Django
+- RESTful API Development
+- Database Management
+- Web Application Architecture
+- Software Development Practices
+
+---
+
+## 💻 Development Environment
+
+| Tool | Environment |
+|:---|:---|
+| Code Editor | Visual Studio Code |
+| Version Control | Git & GitHub |
+| Terminal | Git Bash |
+| Local Development | Laragon |
+| API Testing | Postman |
+| Development Assistant | Antigravity |
+
+---
+
+## 📊 GitHub Activity & Stats
+
+<div align="center">
+
+### Muhamad Raihan's GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=muhamad-raihan77&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="100%"/>
+
+### Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamad-raihan77&layout=compact&theme=github_dark&hide_border=true" width="100%"/>
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=muhamad-raihan77&theme=github-dark-blue&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-muhamad--raihan77-181717?style=for-the-badge&logo=github)](https://github.com/muhamad-raihan77)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-reyhanrf.my.id-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reyhanrf.my.id)
+
+</div>
+
+---
+
+<div align="center">
+
+### Learning, Building, and Growing Through Technology.
+
+*Turning ideas into practical digital solutions.*
+
+<sub>© 2026 Muhamad Raihan · All Rights Reserved</sub>
+
+</div>
