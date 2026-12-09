@@ -18,13 +18,64 @@ Building practical web applications and digital solutions.
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in web development and technology.
+<?php
 
-I enjoy learning how websites and applications are designed and developed, from creating user interfaces to building backend systems and managing databases. I believe technology is not just about developing applications, but also about creating useful solutions that can solve real-world problems.
+class MuhamadRaihan
+{
+    public string $name = "Muhamad Raihan";
+    public string $major = "Information Systems Student";
+    public string $role = "Junior Full-Stack Web Developer";
 
-Currently, I am focusing on improving my skills in full-stack web development through academic assignments, personal projects, and hands-on experience. I enjoy exploring new technologies, experimenting with different ideas, and continuously improving my development skills.
+    public array $languages = [
+        "PHP",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Python"
+    ];
 
-I am always open to learning new things, exploring opportunities, and collaborating with others to grow as a developer.
+    public array $frameworks = [
+        "Laravel",
+        "CodeIgniter",
+        "Bootstrap",
+        "Tailwind CSS"
+    ];
+
+    public array $databases = [
+        "MySQL",
+        "PostgreSQL"
+    ];
+
+    public function aboutMe(): string
+    {
+        return "Passionate about building web applications, 
+        developing backend systems, designing user interfaces, 
+        and creating practical digital solutions.";
+    }
+
+    public function currentFocus(): array
+    {
+        return [
+            "Full-Stack Web Development",
+            "PHP & Laravel Development",
+            "Database Management",
+            "Software Engineering"
+        ];
+    }
+
+    public function getStatus(): string
+    {
+        return "Always Learning & Improving";
+    }
+}
+
+$developer = new MuhamadRaihan();
+
+echo $developer->aboutMe();
+echo $developer->getStatus();
+
+?>
+.
 
 ---
 
