@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,50:1e40af,100:0891b2&height=160&section=header&text=Muhamad%20Raihan&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Information%20Systems%20%7C%20Full-Stack%20Web%20Development&descSize=13&descAlignY=65" width="100%"/>
 
@@ -18,6 +17,7 @@ Building practical web applications and digital solutions.
 
 ## 👨‍💻 About Me
 
+```php
 <?php
 
 class MuhamadRaihan
@@ -26,19 +26,20 @@ class MuhamadRaihan
     public string $major = "Information Systems Student";
     public string $role = "Junior Full-Stack Web Developer";
 
-    public array $languages = [
+    public array $programmingLanguages = [
         "PHP",
         "JavaScript",
+        "Python",
         "HTML",
-        "CSS",
-        "Python"
+        "CSS"
     ];
 
     public array $frameworks = [
         "Laravel",
         "CodeIgniter",
         "Bootstrap",
-        "Tailwind CSS"
+        "Tailwind CSS",
+        "Vue.js"
     ];
 
     public array $databases = [
@@ -48,8 +49,8 @@ class MuhamadRaihan
 
     public function aboutMe(): string
     {
-        return "Passionate about building web applications, 
-        developing backend systems, designing user interfaces, 
+        return "Passionate about building web applications,
+        developing backend systems, designing user interfaces,
         and creating practical digital solutions.";
     }
 
@@ -58,14 +59,15 @@ class MuhamadRaihan
         return [
             "Full-Stack Web Development",
             "PHP & Laravel Development",
-            "Database Management",
-            "Software Engineering"
+            "JavaScript & Vue.js",
+            "RESTful API Development",
+            "Database Management"
         ];
     }
 
     public function getStatus(): string
     {
-        return "Always Learning & Improving";
+        return "Always Learning, Building & Improving.";
     }
 }
 
@@ -75,7 +77,7 @@ echo $developer->aboutMe();
 echo $developer->getStatus();
 
 ?>
-.
+```
 
 ---
 
@@ -95,7 +97,7 @@ echo $developer->getStatus();
 | Project | Tech Stack | Description |
 |:---|:---|:---|
 | ☕ [Coffee Shop Management System](https://github.com/muhamad-raihan77/coffee-shop-management-system) | Laravel, PHP, MySQL | An integrated coffee shop management system designed to manage products, inventory, sales transactions, and business operations |
-| 🧠 MinddCare App | Mobile Application | A digital application project focused on developing user-oriented solutions |
+| 🧠 MindCare App | Mobile Application | A digital application project focused on developing user-oriented solutions |
 | 🎓 CI3 Web Akademik | CodeIgniter 3, PHP, MySQL | An academic information system designed to support educational administration and academic data management |
 | 🌱 Nurtiva | Web Application | A digital project focused on developing practical solutions through technology |
 | 🏢 [Organization Management System](https://github.com/muhamad-raihan77/projek12-ci3-web-organisasi-prfict-hima) | CodeIgniter 3, PHP, MySQL | A web-based application for managing organizational administration, programs, member information, and documentation |
