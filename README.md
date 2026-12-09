@@ -17,66 +17,16 @@ Building practical web applications and digital solutions.
 
 ## 👨‍💻 About Me
 
-```php
-<?php
+```
 
-class MuhamadRaihan
-{
-    public string $name = "Muhamad Raihan";
-    public string $major = "Information Systems Student";
-    public string $role = "Junior Full-Stack Web Developer";
+Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in full-stack web development and technology.
 
-    public array $programmingLanguages = [
-        "PHP",
-        "JavaScript",
-        "Python",
-        "HTML",
-        "CSS"
-    ];
+I enjoy building web applications and exploring how different technologies work together, from designing user interfaces to developing backend systems and managing databases. I am particularly interested in **PHP, Laravel, JavaScript, and MySQL**.
 
-    public array $frameworks = [
-        "Laravel",
-        "CodeIgniter",
-        "Bootstrap",
-        "Tailwind CSS",
-        "Vue.js"
-    ];
+Currently, I am focusing on improving my development skills through academic assignments, personal projects, and hands-on experience. I enjoy learning new technologies, experimenting with ideas, writing clean code, and building practical applications that solve real-world problems.
 
-    public array $databases = [
-        "MySQL",
-        "PostgreSQL"
-    ];
+I believe that continuous learning and practical experience are essential to becoming a better developer. I am always open to new opportunities, challenges, and collaborations that help me grow professionally.
 
-    public function aboutMe(): string
-    {
-        return "Passionate about building web applications,
-        developing backend systems, designing user interfaces,
-        and creating practical digital solutions.";
-    }
-
-    public function currentFocus(): array
-    {
-        return [
-            "Full-Stack Web Development",
-            "PHP & Laravel Development",
-            "JavaScript & Vue.js",
-            "RESTful API Development",
-            "Database Management"
-        ];
-    }
-
-    public function getStatus(): string
-    {
-        return "Always Learning, Building & Improving.";
-    }
-}
-
-$developer = new MuhamadRaihan();
-
-echo $developer->aboutMe();
-echo $developer->getStatus();
-
-?>
 ```
 
 ---
