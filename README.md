@@ -17,17 +17,15 @@ Building practical web applications and digital solutions.
 
 ## 👨‍💻 About Me
 
-```
+Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in web development and technology.
 
-Hello! I'm **Muhamad Raihan**, an Information Systems student with a strong interest in full-stack web development and technology.
+I enjoy learning how websites and applications are designed and developed, from creating user interfaces to building backend systems and managing databases. I am particularly interested in **PHP, Laravel, JavaScript, and MySQL**.
 
-I enjoy building web applications and exploring how different technologies work together, from designing user interfaces to developing backend systems and managing databases. I am particularly interested in **PHP, Laravel, JavaScript, and MySQL**.
+Currently, I am focusing on improving my skills in full-stack web development through academic assignments, personal projects, and hands-on experience. I enjoy exploring new technologies, trying different ideas, and continuously improving my coding skills.
 
-Currently, I am focusing on improving my development skills through academic assignments, personal projects, and hands-on experience. I enjoy learning new technologies, experimenting with ideas, writing clean code, and building practical applications that solve real-world problems.
+I believe technology is not just about writing code, but also about creating useful applications that can solve real-world problems.
 
-I believe that continuous learning and practical experience are essential to becoming a better developer. I am always open to new opportunities, challenges, and collaborations that help me grow professionally.
-
-```
+I am always open to learning new things, exploring opportunities, and collaborating with others to grow as a developer.
 
 ---
 
@@ -98,17 +96,21 @@ I believe that continuous learning and practical experience are essential to bec
 
 <div align="center">
 
-### Muhamad Raihan's GitHub Statistics
+### GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=muhamad-raihan77&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=muhamad-raihan77&show_icons=true&theme=github_dark&hide_border=true" width="100%" alt="GitHub Statistics"/>
 
 ### Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamad-raihan77&layout=compact&theme=github_dark&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamad-raihan77&layout=compact&theme=github_dark&hide_border=true" width="100%" alt="Most Used Languages"/>
 
 ### Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=muhamad-raihan77&theme=github-dark-blue&hide_border=true" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=muhamad-raihan77&theme=github-dark-blue&hide_border=true" width="100%" alt="Contribution Streak"/>
+
+### Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muhamad-raihan77&theme=github-compact&hide_border=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
